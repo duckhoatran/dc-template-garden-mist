@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Garden wedding invitation — generated with Digital Concierge" />
+  <title>Lan &amp; Khôi — Garden Wedding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a href="#top" class="brand" data-i18n="heroTitle">Lan &amp; Khôi</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#story" data-i18n="navStory">Story</a>
+      <a href="#schedule" data-i18n="navSchedule">Schedule</a>
+      <a href="#venue" data-i18n="navVenue">Venue</a>
+      <a href="#rsvp" data-i18n="navRsvp">RSVP</a>
+      <a href="#gallery" data-i18n="navGallery">Moments</a>
+    </nav>
+    <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">EN</button>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero-media" id="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-tag" data-i18n="heroTag">Garden Wedding</p>
+        <h1 class="hero-title" id="hero-title">Lan &amp; Khôi</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">Join us in the garden</p>
+        <p class="hero-date" id="hero-date"></p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#rsvp" data-i18n="heroRsvp">RSVP</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="container container-narrow">
+        <p class="section-tag" data-i18n="navStory">Story</p>
+        <h2 class="section-title" data-i18n="storyTitle">Our Story</h2>
+        <p class="section-body" id="story-body"></p>
+      </div>
+    </section>
+
+    <section class="section" id="schedule">
+      <div class="container container-narrow">
+        <p class="section-tag" data-i18n="navSchedule">Schedule</p>
+        <h2 class="section-title" data-i18n="scheduleTitle">Schedule</h2>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <section class="section" id="venue">
+      <div class="container container-narrow">
+        <p class="section-tag" data-i18n="navVenue">Venue</p>
+        <h2 class="section-title" data-i18n="venueTitle">Venue</h2>
+        <p class="section-subtitle" id="venue-subtitle"></p>
+        <div class="venue-line">
+          <p class="venue-name" id="venue-name"></p>
+          <p class="venue-address" id="venue-address"></p>
+          <a class="btn btn-outline" id="venue-map" href="#" target="_blank" rel="noopener">
+            <span data-i18n="directions">Directions</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calendar">
+      <div class="container container-narrow">
+        <p class="section-tag" data-i18n="addCalendar">Save the date</p>
+        <h2 class="section-title" data-i18n="saveDate">Add to calendar</h2>
+        <div class="btn-row" id="calendar-actions"></div>
+      </div>
+    </section>
+
+    <section class="section" id="rsvp">
+      <div class="container container-narrow">
+        <p class="section-tag" data-i18n="navRsvp">RSVP</p>
+        <h2 class="section-title" data-i18n="rsvpTitle">RSVP</h2>
+        <p class="section-body" id="rsvp-body"></p>
+        <div class="btn-row" id="rsvp-actions"></div>
+        <div class="rsvp-frame" id="rsvp-frame"></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <p class="section-tag" data-i18n="navGallery">Moments</p>
+        <h2 class="section-title" data-i18n="galleryTitle">Gallery</h2>
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <div class="btn-row" id="gallery-actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-made"></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
